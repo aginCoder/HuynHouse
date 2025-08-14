@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huyền House - Thưởng thức hương vị cà phê đích thực</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Huyền House</h1>
+            </div>
+            <button class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#menu">Thực đơn</a></li>
+                <li><a href="#about">Về chúng tôi</a></li>
+                <li><a href="#admin">Giới thiệu</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#cart"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#search"><i class="fas fa-search"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Chạm đất, thức tỉnh bản nguyên</h1>
+            <p>Thưởng thức những tách cà phê thơm ngon, được chọn lọc từ những hạt cà phê chất lượng nhất</p>
+            <a href="#menu" class="cta-button">Xem thực đơn</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2>Thực đơn của chúng tôi</h2>
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">Tất cả</button>
+            <button class="category-btn" data-category="coffee">Cà phê</button>
+            <button class="category-btn" data-category="tea">Trà</button>
+            <button class="category-btn" data-category="dessert">Bánh ngọt</button>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Cà phê đen">
+                <h3>Cà phê đen</h3>
+                <p>Hương vị đậm đà, thơm ngon</p>
+                <span class="price">25.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Hòa quyện giữa cà phê và sữa</p>
+                <span class="price">35.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="tea">
+                <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Trà sữa">
+                <h3>Trà sữa</h3>
+                <p>Hương vị trà thơm ngon</p>
+                <span class="price">30.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Tiramisu">
+                <h3>Tiramisu</h3>
+                <p>Bánh ngọt đặc trưng của Ý</p>
+                <span class="price">45.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>Về chúng tôi</h2>
+            <p>Chỉ cần làm điều nhỏ bằng trái tim lớn - đã đủ để gieo một thương hiệu đẹp lành</p>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Cà phê chất lượng</h3>
+                    <p>Hạt cà phê được chọn lọc kỹ lưỡng</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <h3>Phục vụ tận tâm</h3>
+                    <p>Đội ngũ nhân viên chuyên nghiệp</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-clock"></i>
+                    <h3>Mở cửa 24/7</h3>
+                    <p>Phục vụ mọi lúc bạn cần</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="admin" class="admin-section">
+        <div class="admin-container">
+            <div class="admin-text">
+                <h2>Chủ thương hiệu - Trương Dạ Huyền</h2>
+                <h3>Câu chuyện thương hiệu "Từ đất đỏ đến đôi tay tụi mình"</h3>
+                <p>☕ <b>HUYỀN COFFEE</b> – MỘT KHOẢNG LẶNG NHỎ
+
+                    Mình sinh ra và lớn lên ở Buôn Ma Thuột – nơi sáng sớm thơm mùi cà phê mới rang, trưa nắng trải vàng
+                    trên mái nhà, và chiều thì gió thổi rì rào qua những con dốc nhỏ.
+
+                    Huyền Coffee bắt đầu từ tình cảm dành cho vùng đất ấy. Mình thương cà phê – không chỉ bởi hương vị,
+                    mà bởi những điều bình dị đi kèm theo nó: một buổi sáng yên ắng, vài câu chuyện bên ly nhỏ, hay chỉ
+                    đơn giản là cảm giác được thở chậm giữa những ngày đầy tiếng động.
+
+                    Không cần ồn ào, không cần vội vã – Huyền Coffee là nơi dành cho những ai yêu sự tử tế, thật thà và
+                    mộc mạc.
+                    <br><b>Sinh ra từ đất đỏ, lớn lên cùng những điều nhẹ nhàng.</b>
+                    </p>
+            </div>
+            <div class="admin-image">
+                <img src="./avt.jpg" alt="Chủ thương hiệu">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Liên hệ với chúng tôi</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>01 Trần Quang Khải - Đắk Lắk</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>0977571369</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>truongdahuyen@gmail.com</p>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Họ và tên" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Tin nhắn của bạn" required></textarea>
+                <button type="submit" class="submit-btn">Gửi tin nhắn</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Huyền House</h3>
+                <p>Mang đến cho bạn những trải nghiệm cà phê tuyệt vời nhất</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liên kết</h3>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#menu">Thực đơn</a></li>
+                    <li><a href="#about">Về chúng tôi</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Theo dõi chúng tôi</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Photo by 2025 Huyền House.</p>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Giỏ hàng</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Tổng cộng: <span id="total-amount">0đ</span></h3>
+            </div>
+            <button id="checkout-btn">Thanh toán</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

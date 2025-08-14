@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm - Huyn Coffee</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Huyền House</h1>
+            </div>
+            <button class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#menu">Thực đơn</a></li>
+                <li><a href="#about">Về chúng tôi</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#cart"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#search"><i class="fas fa-search"></i></a>
+            </div>
+        </nav>
+    </header>
+    <section class="menu-section" style="margin-top: 80px;">
+        <h2>Sản phẩm của chúng tôi</h2>
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">Tất cả</button>
+            <button class="category-btn" data-category="coffee">Cà phê</button>
+            <button class="category-btn" data-category="tea">Trà</button>
+            <button class="category-btn" data-category="dessert">Bánh ngọt</button>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Cà phê đen">
+                <h3>Cà phê đen</h3>
+                <p>Hương vị đậm đà, thơm ngon</p>
+                <span class="price">25.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Hòa quyện giữa cà phê và sữa</p>
+                <span class="price">35.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="tea">
+                <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Trà sữa">
+                <h3>Trà sữa</h3>
+                <p>Hương vị trà thơm ngon</p>
+                <span class="price">30.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Tiramisu">
+                <h3>Tiramisu</h3>
+                <p>Bánh ngọt đặc trưng của Ý</p>
+                <span class="price">45.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Bánh Brownie">
+                <h3>Bánh Brownie</h3>
+                <p>Bánh socola mềm mịn, ngọt ngào</p>
+                <span class="price">28.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <div class="menu-item" data-category="tea">
+                <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+                    alt="Trà đào">
+                <h3>Trà đào</h3>
+                <p>Trà đào tươi mát, giải nhiệt</p>
+                <span class="price">32.000đ</span>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Huyền House</h3>
+                <p>Mang đến cho bạn những trải nghiệm cà phê tuyệt vời nhất</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liên kết</h3>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#menu">Thực đơn</a></li>
+                    <li><a href="#about">Về chúng tôi</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Theo dõi chúng tôi</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Photo by 2025 Huyền House.</p>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
